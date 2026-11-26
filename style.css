@@ -1,0 +1,162 @@
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f5;
+    color: #243b32;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+header {
+    background-color: #145c43;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b8e6c9;
+}
+
+/* HOME SECTION */
+#home {
+    min-height: 450px;
+    background: linear-gradient(120deg, #145c43, #25845f);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+#home h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* BUTTON */
+button {
+    background-color: #f4b942;
+    color: #243b32;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e5a928;
+}
+
+/* ABOUT SECTION */
+#about {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+#about h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #145c43;
+}
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* OPPORTUNITIES */
+#opportunities {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+#opportunities h2 {
+    color: #145c43;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 280px;
+    min-height: 190px;
+    background-color: white;
+    padding: 30px 20px;
+    margin: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #25845f;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #145c43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+        margin: 12px auto;
+    }
+}
